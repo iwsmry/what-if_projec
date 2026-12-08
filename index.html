@@ -1,0 +1,711 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>WHAT IF?</title>
+
+    <link rel="stylesheet" href="style.css">
+
+    <script src="translations.js" defer></script>
+    <script src="accounts.js" defer></script>
+    <script src="script.js" defer></script>
+</head>
+
+<body>
+<main id="app">
+
+    <button id="languageSwitch" class="language-switch">RU</button>
+
+    <!-- HOME -->
+    <section id="homeScreen" class="home-screen">
+      <div class="cosmos"></div>
+  
+      <header class="home-heading">
+        <h1>WHAT IF?</h1>
+          <p class="eyebrow" data-i18n="subtitle">
+              THERE IS MORE THAN ONE VERSION OF YOUR LIFE
+          </p>
+          
+      </header>
+  
+      <div class="portals">
+  
+          <!-- SOCIAL -->
+          <button class="portal portal-social" data-section="social">
+              <span class="portal-label" data-i18n="social">SOCIAL</span>
+              <span class="portal-subtitle" data-i18n="socialSubtitle">
+                A NIGHT OUT
+            </span>
+              <span class="portal-glow"></span>
+              <span class="portal-frame">
+                  <span class="frame-inner"></span>
+                  <span class="frame-crown"></span>
+              </span>
+              <span class="portal-door">
+                  <span class="door-leaf left">
+                      <span class="door-panel outer"></span>
+                      <span class="door-panel inner"></span>
+                      <span class="door-ornament"></span>
+                      <span class="door-handle"></span>
+                  </span>
+                  <span class="door-leaf right">
+                      <span class="door-panel outer"></span>
+                      <span class="door-panel inner"></span>
+                      <span class="door-ornament"></span>
+                      <span class="door-handle"></span>
+                  </span>
+              </span>
+          </button>
+  
+          <!-- DIGITAL -->
+          <button class="portal portal-digital" data-section="digital">
+              <span class="portal-label" data-i18n="digital">DIGITAL</span>
+              <span class="portal-subtitle" data-i18n="digitalSubtitle">
+                PERFECT FEED
+            </span>
+              <span class="portal-glow"></span>
+              <span class="portal-frame">
+                  <span class="frame-inner"></span>
+                  <span class="frame-crown"></span>
+              </span>
+              <span class="portal-door">
+                  <span class="door-leaf left">
+                      <span class="door-panel outer"></span>
+                      <span class="door-panel inner"></span>
+                      <span class="door-ornament"></span>
+                      <span class="door-handle"></span>
+                  </span>
+                  <span class="door-leaf right">
+                      <span class="door-panel outer"></span>
+                      <span class="door-panel inner"></span>
+                      <span class="door-ornament"></span>
+                      <span class="door-handle"></span>
+                  </span>
+              </span>
+          </button>
+  
+          <!-- CHOICES -->
+          <button class="portal portal-choices" data-section="choices">
+              <span class="portal-label" data-i18n="choices">CHOICES</span>
+              <span class="portal-subtitle" data-i18n="choicesSubtitle">
+                ANOTHER FUTURE
+            </span>
+              <span class="portal-glow"></span>
+              <span class="portal-frame">
+                  <span class="frame-inner"></span>
+                  <span class="frame-crown"></span>
+              </span>
+              <span class="portal-door">
+                  <span class="door-leaf left">
+                      <span class="door-panel outer"></span>
+                      <span class="door-panel inner"></span>
+                      <span class="door-ornament"></span>
+                      <span class="door-handle"></span>
+                  </span>
+                  <span class="door-leaf right">
+                      <span class="door-panel outer"></span>
+                      <span class="door-panel inner"></span>
+                      <span class="door-ornament"></span>
+                      <span class="door-handle"></span>
+                  </span>
+              </span>
+          </button>
+  
+      </div>
+  </section>
+
+    <!-- SECTION -->
+    <section id="sectionScreen" class="section-screen" hidden>
+        <button id="backHome" class="back-home" data-i18n="back">
+            ← BACK
+        </button>
+
+        <div class="section-content">
+            <p class="eyebrow" data-i18n="selected">YOU ENTERED</p>
+            <h2 id="sectionTitle"></h2>
+            <p class="section-note" data-i18n="sectionPlaceholder">
+                This world is being prepared.
+            </p>
+        </div>
+
+        <!-- SOCIAL: SCENE 1 -->
+        <div id="socialScene" class="social-scene" hidden>
+
+            <div id="socialSceneOne" class="social-stage">
+                <div class="social-photo">
+                    <img
+                        src="images/SOCIAL/social-party-story.jpg"
+                        alt="A party photo shared online"
+                    >
+
+                    <div class="social-caption">
+                        <p data-i18n="socialCaption">
+                            The perfect night. The perfect people.
+                        </p>
+
+                        <button id="lookAround" data-i18n="lookAround">
+                            LOOK AROUND
+                        </button>
+                    </div>
+                </div>
+            </div>
+
+            <!-- SOCIAL: SCENE 2 -->
+            <div id="socialSceneTwo" class="social-stage" hidden>
+                <div class="social-photo">
+                    <img
+                        src="images/SOCIAL/social-party-pov.jpg"
+                        alt="The party from another perspective"
+                    >
+
+                    <button class="social-hotspot hotspot-phone" data-type="phone">
+                      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7">
+                          <rect x="6" y="2" width="12" height="20" rx="2.5"/>
+                          <path d="M10 18h4"/>
+                      </svg>
+                  </button>
+
+                  <button class="social-hotspot hotspot-talk" data-type="talk">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7">
+                        <path d="M20 11.5a7.5 7.5 0 0 1-7.5 7.5H5l-2 2v-9.5A7.5 7.5 0 0 1 10.5 4h2A7.5 7.5 0 0 1 20 11.5Z"/>
+                    </svg>
+                </button>
+
+                  <button class="social-hotspot hotspot-couple" data-type="couple">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7">
+                        <path d="M20.8 8.8c0 5-8.8 10-8.8 10s-8.8-5-8.8-10a4.8 4.8 0 0 1 8.8-2.5 4.8 4.8 0 0 1 8.8 2.5Z"/>
+                    </svg>
+                </button>
+
+                    <button class="social-hotspot hotspot-group"
+                            data-hotspot="group"
+                            aria-label="Group photo"></button>
+                </div>
+
+                <div class="social-navigation">
+                    <button id="socialBackOne" data-i18n="backToPost">
+                      BACK TO POST
+                    </button>
+
+                    <button id="socialReveal" data-i18n="revealReality">
+                        SEE WHAT REALLY HAPPENED
+                    </button>
+                </div>
+            </div>
+
+            <!-- SOCIAL: INTERACTIVE POPUP -->
+            <div id="socialPopup" class="social-popup" hidden>
+                <div class="social-popup-content">
+                    <button id="closeSocialPopup" class="popup-close">
+                        ×
+                    </button>
+                    <h3 id="socialPopupTitle"></h3>
+                    <p id="socialPopupText"></p>
+                </div>
+            </div>
+            <div id="talkScene" class="talk-scene" hidden>
+              <div class="talk-photo">
+                  <img src="images/SOCIAL/social-party-window.jpg" alt="Two girls talking by the window">
+          
+                  <div class="talk-dialogue">
+                      <p id="talkSpeaker">Amelia</p>
+                      <p id="talkText"></p>
+                      <button id="talkNext">NEXT →</button>
+                  </div>
+              </div>
+          
+              <button id="talkBack" class="talk-back">← BACK</button>
+          </div>
+
+            <!-- SOCIAL: SCENE 3 -->
+            <div id="socialSceneThree" class="social-stage" hidden>
+                <div class="social-photo">
+                    <img
+                        src="images/SOCIAL/social-party-reality.jpg"
+                        alt="What the party was really like"
+                    >
+                </div>
+
+                <div class="social-navigation">
+                    <button id="socialFinish" data-i18n="continue">
+                        CONTINUE
+                    </button>
+                </div>
+            </div>
+
+        </div>
+      <!-- CHOICES -->
+<div id="choicesScene" class="choices-scene" hidden>
+
+  <!-- DREAM -->
+  <div id="choicesDream" class="choices-stage">
+      <img src="images/CHOICES/choices-dream.jpg" alt="Dream">
+
+      <div class="choices-dialogue">
+          What if your future started somewhere else?
+      </div>
+
+      <button id="dreamContinue">CONTINUE</button>
+  </div>
+
+  <!-- WORLD WITH NOTEBOOK -->
+  <div id="choicesEmail" class="choices-stage" hidden>
+    <img src="images/CHOICES/choices-rejection.jpg" alt="Your room">
+
+      <div class="choices-dialogue">
+          Your application is waiting to be completed.
+      </div>
+
+      <button id="openNotebook" class="notebook-hotspot"
+              aria-label="Open notebook">
+          💻
+      </button>
+  </div>
+
+  <!-- NOTEBOOK APPLICATION -->
+  <div id="notebookWindow" class="notebook-window" hidden>
+      <div class="notebook-top">
+          <span>APPLICATION PORTAL</span>
+          <button id="closeNotebook">×</button>
+      </div>
+
+      <h2>UNIVERSITY APPLICATION</h2>
+      <p>Make sure your application is complete.</p>
+
+      <label><input type="checkbox" class="application-check"> Personal essay</label>
+      <label><input type="checkbox" class="application-check"> Academic grades</label>
+      <label><input type="checkbox" class="application-check"> Recommendation letter</label>
+      <label><input type="checkbox" class="application-check"> English certificate</label>
+
+      <button id="submitApplication">SUBMIT APPLICATION</button>
+  </div>
+
+  <!-- EMAIL -->
+  <div id="choicesResult" class="choices-stage" hidden>
+    <img src="images/CHOICES/choices-email.jpg" alt="Admission email">
+
+    <div class="email-window">
+      <div class="email-header">
+          <span>✉ UNIVERSITY ADMISSIONS</span>
+          <span>1 NEW MESSAGE</span>
+      </div>
+  
+      <p class="email-from">From: Admissions Office</p>
+      <p class="email-subject">Your application decision</p>
+  
+      <div class="email-body">
+          <h2>Congratulations!</h2>
+          <p>We are delighted to inform you that you have been accepted into our university.</p>
+          <p>Your next chapter starts here. We look forward to welcoming you!</p>
+      </div>
+  
+      <button id="chooseLife">OPEN NEXT CHAPTER</button>
+  </div>
+  </div>
+
+  <!-- CHOOSE A LIFE -->
+  <div id="choicesLives" class="choices-stage" hidden>
+    <img src="images/CHOICES/choices-dream.jpg" alt="Two possible futures">
+
+    <div class="choices-dialogue">
+        Two different lives. One choice. Which one will you explore?
+    </div>
+
+    <div class="life-choice-buttons">
+        <button id="lifeAbroad">LIFE ABROAD</button>
+        <button id="lifeHome">LIFE HOME</button>
+    </div>
+</div>
+
+  <!-- LIFE ABROAD -->
+ <!-- LIFE ABROAD -->
+<div id="lifeAbroadScene" class="life-scene" hidden>
+  <h2>LIFE ABROAD</h2>
+
+  <div class="life-gallery">
+      <img src="images/CHOICES/choices-life-abroad.jpg" alt="Life abroad">
+  </div>
+
+  <div class="life-hotspots">
+      <button class="hotspot abroad-people" data-life-object="abroad-people">PEOPLE</button>
+      <button class="hotspot abroad-phone" data-life-object="abroad-phone">PHONE</button>
+      <button class="hotspot abroad-study" data-life-object="abroad-study">UNIVERSITY</button>
+      <button class="hotspot abroad-city" data-life-object="abroad-city">CITY</button>
+  </div>
+
+  <button type="button" class="life-back">BACK</button>
+</div>
+
+<!-- LIFE HOME -->
+<div id="lifeHomeScene" class="life-scene" hidden>
+  <h2>LIFE HOME</h2>
+
+  <div class="life-gallery">
+      <img src="images/CHOICES/choices-life-home.jpg" alt="Life at home">
+  </div>
+
+  <div class="life-hotspots">
+      <button class="hotspot home-family" data-life-object="home-family">FAMILY</button>
+      <button class="hotspot home-friends" data-life-object="home-friends">FRIENDS</button>
+      <button class="hotspot home-study" data-life-object="home-study">STUDY</button>
+      <button class="hotspot home-routine" data-life-object="home-routine">EVERYDAY LIFE</button>
+  </div>
+
+  <button type="button" class="life-back">BACK</button>
+</div>
+
+  <!-- OBJECT POPUP -->
+  <div id="lifeObjectPopup" class="life-object-popup" hidden>
+    <div class="interactive-life-window">
+
+        <button type="button" id="closeLifePopup" class="return-life">
+            ← RETURN TO LIFE
+        </button>
+
+        <div id="lifeAppContent"></div>
+
+    </div>
+</div>
+
+  <button id="choicesFinish" hidden>BACK TO REALITY</button>
+
+</div>
+
+<button id="choicesFinish" hidden>BACK TO REALITY</button>
+        <!-- DIGITAL INSTAGRAM -->
+<div id="digitalScene" class="digital-scene" hidden>
+
+  <header class="ig-header">
+      <span class="ig-logo">Instagram</span>
+      <div class="ig-header-icons">
+          <span>♡</span>
+          <span>➤</span>
+      </div>
+  </header>
+
+  <div class="ig-stories">
+    <button class="ig-story" data-story="luba">
+      <img class="ig-avatar avatar-luba"
+      src="images/DIGITAL_LV/L-avatar.jpg"
+      alt="Luba">
+        <span>lubochka_bulochka_</span>
+    </button>
+
+    <button class="ig-story" data-story="amelia">
+      <img class="ig-avatar avatar-amelia"
+      src="images/DIGITAL_AM/A-avatar.jpg"
+      alt="Amelia">
+        <span>amelykinie</span>
+    </button>
+
+    <button class="ig-story" data-story="sarah">
+      <img class="ig-avatar avatar-sarah"
+      src="images/DIGITAL_S/S-avatar.jpg"
+      alt="Sarah">
+        <span>sarah.jane</span>
+    </button>
+</div>
+
+  <div class="ig-feed">
+
+      <!-- LUBA -->
+      <article class="ig-post" data-account="luba">
+        <div class="ig-post-header">
+          <button class="ig-profile-open" data-profile="luba">
+            <img class="ig-avatar avatar-luba" src="images/DIGITAL_LV/L-avatar.jpg" alt="Luba">
+          </button>
+          <div>
+              <button class="ig-profile-name" data-profile="luba">
+                  lubochka_bulochka_
+              </button>
+              <small>My evening ✨</small>
+          </div>
+          <span class="ig-dots">•••</span>
+      </div>  
+
+          <button class="ig-photo photo-luba" data-open-post="luba"
+        aria-label="Open Luba's post"
+        style="background-image: url('images/DIGITAL_LV/L-restaurant.jpg')">
+</button>
+
+          <div class="ig-actions">
+              <button class="ig-like" data-like="luba">♡</button>
+              <button data-comment-focus="luba">♡</button>
+              <span>➤</span>
+              <button class="ig-follow" data-follow="luba">Follow</button>
+          </div>
+
+          <div class="ig-post-info">
+              <strong><span data-likes="luba">128</span> likes</strong>
+              <p><b>lubochka_bulochka_</b> A night to remember 💗</p>
+              <button class="ig-comments-open" data-open-post="luba">
+                  View all comments
+              </button>
+          </div>
+
+          <div class="ig-comment-preview" data-comments="luba"></div>
+          <form class="ig-comment-form" data-form="luba">
+              <input placeholder="Add a comment..." maxlength="180">
+              <button type="submit">Post</button>
+          </form>
+      </article>
+
+      <!-- AMELIA -->
+      <article class="ig-post" data-account="amelia">
+        <div class="ig-post-header">
+          <button class="ig-profile-open" data-profile="amelia">
+            <img class="ig-avatar avatar-amelia"
+            src="images/DIGITAL_AM/A-avatar.jpg"
+            alt="Amelia">
+          </button>
+          <div>
+              <button class="ig-profile-name" data-profile="amelia">
+                  amelykinie
+              </button>
+              <small>little moments 🤍</small>
+          </div>
+          <span class="ig-dots">•••</span>
+      </div>
+
+          <button class="ig-photo photo-amelia" data-open-post="amelia"
+                  aria-label="Open Amelia's post">
+              
+          </button>
+
+          <div class="ig-actions">
+              <button class="ig-like" data-like="amelia">♡</button>
+              <button data-comment-focus="amelia">♡</button>
+              <span>➤</span>
+              <button class="ig-follow" data-follow="amelia">Follow</button>
+          </div>
+
+          <div class="ig-post-info">
+              <strong><span data-likes="amelia">246</span> likes</strong>
+              <p><b>amelykinie</b> My favourite kind of days 🤍</p>
+              <button class="ig-comments-open" data-open-post="amelia">
+                  View all comments
+              </button>
+          </div>
+
+          <div class="ig-comment-preview" data-comments="amelia"></div>
+          <form class="ig-comment-form" data-form="amelia">
+              <input placeholder="Add a comment..." maxlength="180">
+              <button type="submit">Post</button>
+          </form>
+      </article>
+
+      <!-- SARAH -->
+      <article class="ig-post" data-account="sarah">
+        <div class="ig-post-header">
+          <button class="ig-profile-open" data-profile="sarah">
+            <img class="ig-avatar avatar-sarah" src="images/DIGITAL_S/S-avatar.jpg" alt="Sarah">
+          </button>
+          <div>
+              <button class="ig-profile-name" data-profile="sarah">
+                  sarah.jane
+              </button>
+              <small>Another little achievement 🏆</small>
+          </div>
+          <span class="ig-dots">•••</span>
+      </div>
+
+            <button class="ig-photo photo-sarah" data-open-post="sarah"
+                    aria-label="Open Sarah's post">
+                
+            </button>
+
+            <div class="ig-actions">
+                <button class="ig-like" data-like="sarah">♡</button>
+                <button data-comment-focus="sarah">♡</button>
+                <span>➤</span>
+                <button class="ig-follow" data-follow="sarah">Follow</button>
+            </div>
+
+            <div class="ig-post-info">
+                <strong><span data-likes="sarah">391</span> likes</strong>
+                <p><b>sarah.jane</b> Hard work pays off ✨</p>
+                <button class="ig-comments-open" data-open-post="sarah">
+                    View all comments
+                </button>
+            </div>
+
+            <div class="ig-comment-preview" data-comments="sarah"></div>
+            <form class="ig-comment-form" data-form="sarah">
+                <input placeholder="Add a comment..." maxlength="180">
+                <button type="submit">Post</button>
+            </form>
+        </article>
+
+    </div>
+    <button id="digitalExit" class="digital-exit">
+      <span class="digital-exit-icon">✧</span>
+      <span>LEAVE THIS WORLD</span>
+  </button>
+</div>
+<div id="igProfileViewer" class="ig-profile-viewer" hidden>
+  <div class="ig-profile-header">
+    <button id="igProfileBack">←</button>
+    <strong id="igProfileUsername">amelykinie</strong>
+    <button id="igProfileFollow" class="ig-follow" data-follow="">
+        Follow
+    </button>
+</div>
+
+  <div class="ig-profile-info">
+    <img class="ig-avatar avatar-amelia ig-profile-avatar"
+    src="images/DIGITAL_AM/A-avatar.jpg"
+    alt="Amelia">
+
+      <div class="ig-profile-stats">
+          <div><strong>3</strong><span>posts</span></div>
+          <div><strong id="igProfileFollowers">59K</strong><span>followers</span></div>
+          <div><strong>846</strong><span>following</span></div>
+      </div>
+  </div>
+
+  <div class="ig-profile-bio">
+      <strong>Amelia</strong>
+      <p>little moments, big memories 🤍</p>
+      <span>✨ making life beautiful</span>
+  </div>
+
+  <div class="ig-profile-tabs">▦</div>
+
+  <div class="ig-profile-grid">
+    <button
+    type="button"
+    class="ig-profile-photo photo-amelia"
+    data-profile-photo="images/DIGITAL_AM/A-wedding.jpg"
+></button>
+      <div class="ig-profile-photo profile-amelia-2"></div>
+      <div class="ig-profile-photo profile-amelia-3"></div>
+  </div>
+</div>
+
+<!-- STORY VIEWER -->
+<div id="igStoryViewer" class="ig-story-viewer" hidden>
+    <button id="igStoryClose" class="ig-story-close">×</button>
+    <div class="ig-story-progress"></div>
+    <div id="igStoryContent" class="ig-story-content"></div>
+</div>
+
+<!-- POST VIEWER -->
+<div id="igPostViewer" class="ig-post-viewer" hidden>
+    <button id="igPostClose" class="ig-story-close">×</button>
+    <div id="igPostContent"></div>
+</div>
+    </section>
+    <div id="portalFlight" class="portal-flight" hidden>
+      <div class="flight-light"></div>
+    </div>
+    <!-- FINAL SCREEN -->
+    <section id="endingScreen" class="ending-screen" hidden>
+
+      <img
+          class="ending-background"
+          src="images/FINAL/ending-background.jpg"
+          alt=""
+      >
+  
+      <div class="ending-overlay"></div>
+  
+      <div class="ending-content">
+          <h1 class="ending-logo">WHAT IF?</h1>
+  
+          <div class="ending-message">
+              <p class="ending-lilac" data-i18n="endingLineOne">
+                  You saw what could have been.
+              </p>
+  
+              <p class="ending-white" data-i18n="endingLineTwo">
+                  But your story isn't over.
+              </p>
+          </div>
+  
+          <div class="ending-divider"></div>
+  
+          <button
+              id="backToReality"
+              class="ending-button"
+              data-i18n="backToReality"
+          >
+              BACK TO REALITY
+          </button>
+      </div>
+  
+  </section>
+</section>
+<section id="digitalEnding" class="digital-ending" hidden>
+  <div class="digital-notification" id="digitalNotification">
+      <div class="notification-icon">◎</div>
+      <div>
+          <strong>Instagram</strong>
+          <p>Someone mentioned you in their story</p>
+          <span>now</span>
+      </div>
+  </div>
+
+  <div id="digitalMessage" class="digital-message" hidden>
+      <span class="message-eyebrow">A LITTLE REMINDER</span>
+
+      <h2>Perhaps you don't see it...</h2>
+
+      <p>
+          While you were looking into everyone else's lives,
+          someone paused at yours.
+      </p>
+
+      <p>
+          In those ordinary moments you might not even notice,
+          they saw something special.
+      </p>
+
+      <p>
+          Funny, isn't it? While you admired someone else's life,
+          someone was admiring yours.
+      </p>
+
+      <button id="digitalFinish">CONTINUE</button>
+  </div>
+</section>
+</main>
+<div class="phone-overlay" id="phoneOverlay">
+  <div class="phone">
+
+    <div class="phone-top">
+      <span>9:41</span>
+      <span>● ● ●</span>
+    </div>
+
+    <div class="phone-header">
+      <button id="closePhone">←</button>
+
+      <div class="chat-avatar">S</div>
+
+      <div class="chat-contact">
+        <strong>Sarah</strong>
+        <small id="sarahStatus">online</small>
+      </div>
+    </div>
+
+    <div class="chat-date" id="chatDate">
+      TODAY
+    </div>
+
+    <div class="chat-messages" id="chatMessages"></div>
+
+    <form class="chat-input" id="chatForm">
+      <input
+        id="chatInput"
+        type="text"
+        placeholder="Message..."
+        autocomplete="off"
+      >
+      <button type="submit">➤</button>
+    </form>
+
+  </div>
+</div>
+</body>
+</html>
